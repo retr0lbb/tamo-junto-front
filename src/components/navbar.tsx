@@ -5,7 +5,7 @@ import { FaTag } from "react-icons/fa6";
 
 export function NavBar(){
     return (
-        <nav className="w-full fixed flex items-center justify-between px-8 py-2 bottom-0 min-h-16 border-t border-white/10">
+        <nav className="w-full fixed flex items-center justify-between px-8 py-2 bottom-0 min-h-16 bg-[#131313] border-t border-white/10">
             <LinkItems Icon={FaCompass} text="Explore" isActive to={"/"} />
             <LinkItems Icon={FaTag} text="campaigns" to={"/"} />
             <LinkItems Icon={FaUser} text="account" to={"/"} />
